@@ -13,10 +13,12 @@ The goal of the ONMI project is to is to develop open models, interface specific
 
 ONMI specifications are listed [here](https://github.com/openflow-lyo/onmi/wiki/ONMI-Specifications).
 
+There is a central github repository for ONMI information: https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-home
+
 Each subproject has its own github directory, as linked below:
-- https://github.com/OpenNetworkingFoundation/TAPI
-- https://github.com/OpenNetworkingFoundation/5G-xHaul
-- IISOMI to be provided
+- TAPI: https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-tapi-home
+- xHaul: https://github.com/Open-Network-Models-and-Interfaces-ONMI/xhaul-home
+- IISOMI: https://github.com/Open-Network-Models-and-Interfaces-ONMI/iisomi-home
 
 Mailing lists are maintained for each subproject.  There are currently 3 mailing lists:
 - onmi-tapi@groups.google.com or transport-api@opennetworking.org
