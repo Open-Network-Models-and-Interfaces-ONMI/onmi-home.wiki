@@ -23,11 +23,11 @@ Each subproject has its own github directory, as linked below:
 Mailing lists are maintained for each subproject.  There are currently 3 mailing lists:
 - transport-api@opennetworking.org
 - wireless-transport@opennetworking.org
-- iisomi@opennetworking.org (tbd)
+- iisomi@opennetworking.org
 
 The groups meet according to the following schedule:
 - TAPI: Tuesdays
 - xHaul: Tuesdays and Wednesdays
 - iisomi: Fridays
 
-These lists and meetings are open for participation.  All work in ONMI is under Apache 2.0 license (see[license](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-home/blob/main/LICENSE)
+These lists and meetings are open for participation.  All work in ONMI is under Apache 2.0 license (see [license](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-home/blob/main/LICENSE))
