@@ -11,11 +11,11 @@ The goal of the ONMI project is to develop open models, interface specifications
 - Wireless xHaul (xHaul)
 - IISOMI (Informal Inter-SDO Open Modeling Initiative)
 
-ONMI specifications are listed [here](https://github.com/openflow-lyo/onmi/wiki/ONMI-Specifications).
+ONMI specifications are listed [here](https://github.com/openflow-lyo/onmi/wiki/ONMI-Specifications).  Older specifications developed in the ONF can be found [here] (https://github.com/Open-Network-Models-and-Interfaces-ONMI/onf-specifications).  All specifications are available for use under Apache 2.0 license.
 
 There is a central github repository for ONMI information: https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-home
 
-Each subproject has its own github directory, as linked below:
+Each subproject has its own github repository, as linked below:
 - TAPI: https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI
 - xHaul: https://github.com/Open-Network-Models-and-Interfaces-ONMI/xhaul-home
 - IISOMI: https://github.com/Open-Network-Models-and-Interfaces-ONMI/iisomi-home
