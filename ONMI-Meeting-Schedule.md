@@ -9,7 +9,7 @@ xHaul Meeting Sessions:
 
 iisomi Meeting Sessions:
 * Friday mornings at 6:00 AM US Pacific Daylight Time, 9:00 AM US Eastern Daylight Time, 3:00 PM CEsT. Duration one hour.
-* [https://onf.zoom.us/j/853336915?pwd=N1d5SnltUmhHOHlvVk44WmgrNkxDdz09 [onf.zoom.us]](https://urldefense.com/v3/__https:/onf.zoom.us/j/853336915?pwd=N1d5SnltUmhHOHlvVk44WmgrNkxDdz09__;!!OSsGDw!ZdgLVbZdHQpNm_72S9FI7Z8QRsHNdD0X4mEKr6Z4jI_rx9oHbzF0hE915EvS$)
+* [https://zoom-lfx.platform.linuxfoundation.org/meeting/99864897858?password=85a4a405-f125-425d-9381-ff11f15f163e [onf.zoom.us]](https://zoom-lfx.platform.linuxfoundation.org/meeting/99864897858?password=85a4a405-f125-425d-9381-ff11f15f163e)
 
 TST Meeting Sessions:
 * 2nd Monday of every month at 7:00 AM US Pacific Daylight Time, 10:00 AM US Eastern Daylight Time, 4:00 PM CEsT. Duration one hour.
