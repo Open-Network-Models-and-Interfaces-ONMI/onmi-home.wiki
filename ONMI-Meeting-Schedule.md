@@ -2,6 +2,8 @@ TAPI Meeting Sessions:
 * Tuesday mornings at 6:00 AM US Pacific Daylight Time, 9:00 AM US Eastern Daylight Time, 3:00 PM CEsT. Duration two hours.
 * [https://onf.zoom.us/j/450246209?pwd=d3JDWk41TUcrOHVId2pBRXNuWUlGQT09](https://www.google.com/url?q=https%3A%2F%2Fonf.zoom.us%2Fj%2F450246209%3Fpwd%3Dd3JDWk41TUcrOHVId2pBRXNuWUlGQT09&sa=D&source=calendar&usd=2&usg=AOvVaw2Qr2PY0nsVUMZEL4mZJlB5)
 
+[https://zoom-lfx.platform.linuxfoundation.org/meeting/93452173395](https://zoom-lfx.platform.linuxfoundation.org/meeting/93452173395?password=985233ee-c9c6-4bd1-bb54-5b2a5acd622c)
+
 xHaul Meeting Sessions:
 * Tuesday mornings
 * Wednesday mornings at 6:00 AM US Pacific Daylight Time, 9:00 AM US Eastern Daylight Time, 3:00 PM CEsT. Duration one hour.
