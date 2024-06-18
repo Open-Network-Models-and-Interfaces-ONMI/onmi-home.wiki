@@ -11,19 +11,7 @@ The goal of the ONMI project is to develop open models, interface specifications
 The ONMI project currently includes 3 sub-projects:
 
 ## Transport API (TAPI)
-  - Latest release: [TAPI v2.5.0](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/releases/tag/v2.5.0)
-    - [Reference Implementation Agreement TR-547 for TAPI 2.5.1](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/tree/tapi-team-activities/TAPI-TEAM-ACTIVITIES/RIA/Delivered/V3.1)
-    - [Reference Implementation Agreement TR-548 _streaming_ for TAPI 2.5.1](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/blob/tapi-team-activities/TAPI-TEAM-ACTIVITIES/RIA/Delivered/V3.1/TR-548-TAPI_ReferenceImplementationAgreement-Streaming_v3.1.docx)
-  - Main release in production: [TAPI v2.1.3](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/releases/tag/v2.1.3)
-    - [Reference Implementation Agreement TR-547 for TAPI 2.1.3](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/tree/tapi-team-activities/TAPI-TEAM-ACTIVITIES/RIA/Delivered/V1.1)
-    - [Reference Implementation Agreement TR-548 _streaming_ for TAPI 2.1.3](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/blob/tapi-team-activities/TAPI-TEAM-ACTIVITIES/RIA/Delivered/V1.1/otcc2021.ND.003_TR-548_V1.1.zip)
-  - Release in progress: [TAPI develop](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/tree/develop)
-  - Older specifications developed in the ONF can be found [here](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onf-specifications)
-  - [Plan](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/wiki/TAPI-Plan)
-  - [wiki](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/wiki)
-  - [Meeting minutes](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/wiki/2023-%E2%80%90-2024-TAPI-Meeting-Minutes)
-  - [Discussions](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/discussions/categories/tapi-features)
-  - [Contributions](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI/tree/tapi-team-activities/TAPI-TEAM-ACTIVITIES/Contributions)
+  - [TAPI home](https://github.com/Open-Network-Models-and-Interfaces-ONMI/TAPI-Home)
   - To participate in the project please join the mailing list and participate in meetings:
     - Mailing list: transport-api@opennetworking.org
     - Meetings: Tuesday 9:00 AM US Eastern (Daylight) Time. Duration two hours.
