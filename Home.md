@@ -34,8 +34,6 @@ The ONMI project currently includes 3 sub-projects:
     - [Zoom](https://zoom-lfx.platform.linuxfoundation.org/meeting/99864897858?password=85a4a405-f125-425d-9381-ff11f15f163e)
     - Contacts: 
 
-## The **ONMI** project leader is:
-- Lyndon Ong (no affiliation)
   
 ## The **ONMI Technical Steering Team (TST)** includes the following members:
 - Lyndon Ong (no affiliation)
@@ -46,8 +44,5 @@ The ONMI project currently includes 3 sub-projects:
 - Kam Lam (FibreHome USA)
 - Andrea Mazzini (Nokia)
 - Arturo Mayoral (TIP)
-- Karthik Sethuraman (to be reconfirmed)
-- Martin Skorupski (HighStreet)
-- Tracy Van Brakle (ATT)
 
 ### _All work in ONMI is under Apache 2.0 license (see [license](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-home/blob/main/LICENSE))_
