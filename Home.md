@@ -34,6 +34,7 @@ The ONMI project currently includes 3 sub-projects:
     - [Zoom](https://zoom-lfx.platform.linuxfoundation.org/meeting/99864897858?password=85a4a405-f125-425d-9381-ff11f15f163e)
     - Contacts: [Kam Lam] (kam.lam@fhusainc.com), [Bernd Zeuner] (b.zeuner@telekom.de)
 
+## The **ONMI** Meeting Calendar can be found here: [Zoom Meetings Calendar](https://zoom-lfx.platform.linuxfoundation.org/meetings/onmi-project)
   
 ## The **ONMI Technical Steering Team (TST)** includes the following members:
 - Italo Busi (Huawei)
