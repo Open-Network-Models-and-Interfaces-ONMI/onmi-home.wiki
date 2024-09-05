@@ -15,4 +15,5 @@ iisomi Meeting Sessions:
 
 TST Meeting Sessions:
 * 2nd Monday of every month at 7:00 AM US Pacific Daylight Time, 10:00 AM US Eastern Daylight Time, 4:00 PM CEsT. Duration one hour.
-* Details tbd
+
+Link to the ONMI [Zoom Meetings Calendar](https://zoom-lfx.platform.linuxfoundation.org/meetings/onmi-project)
