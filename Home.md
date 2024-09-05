@@ -36,7 +36,6 @@ The ONMI project currently includes 3 sub-projects:
 
   
 ## The **ONMI Technical Steering Team (TST)** includes the following members:
-- Lyndon Ong (no affiliation)
 - Italo Busi (Huawei)
 - Ramon Casellas (CTTC)
 - Nigel Davis (Ciena)
@@ -44,5 +43,6 @@ The ONMI project currently includes 3 sub-projects:
 - Kam Lam (FibreHome USA)
 - Andrea Mazzini (Nokia)
 - Arturo Mayoral (TIP)
+- Lyndon Ong (no affiliation)
 
 ### _All work in ONMI is under Apache 2.0 license (see [license](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-home/blob/main/LICENSE))_
