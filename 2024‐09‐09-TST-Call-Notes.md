@@ -20,6 +20,7 @@ Meeting Notes:
 - Arturo suggests that there should be roles for editor and code-maintainer as critical roles within TAPI, also someone to maintain the flow of the subproject calls.  He suggests exploring this in more detail in future calls.t
 - Arturo also suggests discussing the long and mid-term goals and governance of the TAPI project
 - Jonathan asks about the Tuesday TAPI calls and Friday IISOMI calls, recently participation has been low possibly due to peoples' vacation times - calls are to continue, TAPI calls could discuss MoUs and future work items and pending reorg of the TST with reopen the project once reorg has been done
+- Jonathan notes that OIF plans an Interop event for OFC 2025, OIF has been holding interop events for optical module communications and for OFC plans to broaden this to network level communications and so would be good to incorporate TAPI work as well, we need to make sure we have TAPI support in place for aspects such as optical impairments and path computation.
 
 Action items:
 - Arturo and Lyndon to develop an email call for TST volunteers, circulate within TST and send out to the list
