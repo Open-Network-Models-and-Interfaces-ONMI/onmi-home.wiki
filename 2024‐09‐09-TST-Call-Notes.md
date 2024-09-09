@@ -1,4 +1,4 @@
-Attendees: Lyndon Ong (not affiliated), Jonathan Sadler (Infinera), Kam Lam, Ronald Zavaleta (Telfonica), Edward Echeverry (Telefonica), Juan Pablo Agredo, Arturo Mayoral, Kishore Kumar Kowthalam Gajula, Brian Johnson (Ciena), Italo Busi (Huawei), Gabriele Galimberti, Ramon Casellas, Thorsten Heinze
+Attendees: Lyndon Ong (not affiliated), Jonathan Sadler (Infinera), Kam Lam, Ronald Zavaleta (Telfonica), Edward Echeverry (Telefonica), Juan Pablo Agredo (Telefonica), Arturo Mayoral (TIP MUST), Kishore Kumar Kowthalam Gajula (Nokia), Brian Johnson (Ciena), Italo Busi (Huawei), Gabriele Galimberti (IETF), Ramon Casellas (CTTC), Thorsten Heinze (Telefonica)
 
 Notetaker: Lyndon
 
