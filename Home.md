@@ -21,10 +21,10 @@ The ONMI project currently includes 3 sub-projects:
 ## xHaul (Wireless xHaul)
   - [xHaul home](https://github.com/Open-Network-Models-and-Interfaces-ONMI/xhaul-home)
   - To participate in the project please join the mailing list and participate in meetings:
-    - Mailing list: transport-api@opennetworking.org
+    - Mailing list: wireless-transport@opennetworking.org
     - Meetings: Wednesday mornings at 6:00 AM US Pacific Daylight Time, 9:00 AM US Eastern Daylight Time, 3:00 PM CEsT. Duration one hour.
     - [Klicken Sie hier, um an der Besprechung teilzunehmen](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NzJmY2FiNjktMGZiZS00MzYzLWExMmEtMDY3YjJmNmQyZGE0%40thread.v2/0?context=%7b%22Tid%22%3a%229744600e-3e04-492e-baa1-25ec245c6f10%22%2c%22Oid%22%3a%228373ecd2-b5b9-4b48-849d-3bee853f6cc0%22%7d)
-    - Contacts: [Thorsten Heinze] (thorsten.heinze@telefonica.com)
+    - Contacts: Thorsten Heinze (thorsten.heinze@telefonica.com)
    
 ## IISOMI (Informal Inter-SDO Open Modeling Initiative)
   - [IISOMI home](https://github.com/Open-Network-Models-and-Interfaces-ONMI/iisomi-home)
@@ -32,7 +32,7 @@ The ONMI project currently includes 3 sub-projects:
     - Mailing list: iisomi@opennetworking.org
     - Meetings: Friday 9:00 AM US Eastern (Daylight) Time
     - [Zoom](https://zoom-lfx.platform.linuxfoundation.org/meeting/99864897858?password=85a4a405-f125-425d-9381-ff11f15f163e)
-    - Contacts: [Kam Lam] (kam.lam@fhusainc.com), [Bernd Zeuner] (b.zeuner@telekom.de)
+    - Contacts: Kam Lam (kam.lam@fhusainc.com), Bernd Zeuner (b.zeuner@telekom.de)
 
 ## The **ONMI** Meeting Calendar can be found here: [Zoom Meetings Calendar](https://zoom-lfx.platform.linuxfoundation.org/meetings/onmi-project)
   
