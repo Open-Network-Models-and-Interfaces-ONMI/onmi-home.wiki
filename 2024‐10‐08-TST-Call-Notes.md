@@ -28,4 +28,7 @@ Meeting Notes:
 - OIF MoU
   - Lyndon reviewed the proposed MoU, Jonathan provided additional background, including call for operator involvement
   - No objections were made at the call, approve if no objections on the list in two weeks
-- 
+- Next call,
+  - schedule is 11/11 but Arturo is not available so we will postpone 1 week to 11/18
+  - Kishore has some issues accessing the calendar, Lyndon to check with Michelle on access requirements for read and write
+  - Arturo notes we may want to adjust the length of the TAPI calls to go back to 2 hours
