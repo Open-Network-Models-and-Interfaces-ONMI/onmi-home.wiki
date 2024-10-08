@@ -6,14 +6,14 @@ Attendees: Lyndon Ong (not affiliated), Jonathan Sadler (Infinera), Ronald Zaval
 Notetaker: Lyndon
 
 
-Agenda Items: New TST Volunteers and voting process; TAPI Planning; OIF MoU
+Agenda Items: New TST Volunteers and approval process; TAPI Planning; OIF MoU
 
 Meeting Notes:
 
 - Arturo chaired the call
 - Volunteers for TST: Jonathan, Kishore, Brian, Roshan
   - each provided a short biography
-- Voting method: there were no objections to the volunteers at the call from the TST members present (Arturo and Lyndon), we will leave to next call for any further objections, otherwise the volunteers will be approved as TST members
+- Approval method: there were no objections to the volunteers at the call from the TST members present (Arturo and Lyndon), we will leave to next call for any further objections, otherwise the volunteers will be approved as TST members
 - TAPI project 
   - co-chair and code maintainer positions
     - Brian had volunteered as co-chair but out for the next two weeks, available Oct 29th
