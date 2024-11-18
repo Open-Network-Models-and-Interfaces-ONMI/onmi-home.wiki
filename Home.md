@@ -2,7 +2,7 @@
 
 ![image](https://github.com/openflow-lyo/onmi-home/assets/1117863/7d67722d-8939-4da1-be45-b2d1a2add94e)
 
-### This is the Github landing page for ONMI project.
+### This is the Github landing page for the ONMI project.
 
 ONMI stands for Open Network Modeling and Interfaces. This project stems from the Open Transport Configuration and Control (OTCC) and Open Information Modeling and Tooling (OIMT) projects in the **Open Networking Foundation**. Following the merger of ONF and the Linux Foundation, these projects have now been transitioned to the Linux Foundation as **ONMI**.
 
@@ -16,7 +16,7 @@ The ONMI project currently includes 3 sub-projects:
     - Mailing list: transport-api@opennetworking.org
     - Meetings: Tuesday 9:00 AM US Eastern (Daylight) Time. Duration two hours.
     - [Zoom]( https://zoom-lfx.platform.linuxfoundation.org/meetings/onmi-project)
-    - Contacts: [Andrea Mazzini](andrea.mazzini@nokia.com), [Nigel Davis](ndavis@ciena.com)
+    - Contacts: [Kishore Kumar](kishor.k_g@nokia.com), [Brian Johnson](bjohnson@ciena.com)
   
 ## xHaul (Wireless xHaul)
   - [xHaul home](https://github.com/Open-Network-Models-and-Interfaces-ONMI/xhaul-home)
@@ -39,11 +39,13 @@ The ONMI project currently includes 3 sub-projects:
 ## The **ONMI Technical Steering Team (TST)** includes the following members:
 - Italo Busi (Huawei)
 - Ramon Casellas (CTTC)
-- Nigel Davis (Ciena)
 - Thorsten Heinze (Telefonica)
+- Brian Johnson (Ciena)
+- Roshan Joyce (Fujitsu)
+- Kishore Kumar (Nokia)
 - Kam Lam (FibreHome USA)
-- Andrea Mazzini (Nokia)
 - Arturo Mayoral (TIP)
 - Lyndon Ong (no affiliation)
+- Jonathan Sadler (Infinera)
 
 ### _All work in ONMI is under Apache 2.0 license (see [license](https://github.com/Open-Network-Models-and-Interfaces-ONMI/onmi-home/blob/main/LICENSE))_
