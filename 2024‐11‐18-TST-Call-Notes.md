@@ -2,10 +2,9 @@
 
 Attendees: Lyndon Ong (not affiliated), Jonathan Sadler (Infinera), Kam Lam (FiberHome), Ramon Casellas (CTTC); Arturo Mayoral (TIP MUST), Kishore Kumar Kowthalam Gajula (Nokia), Brian Johnson (Ciena), Roshan Joyce (Fujitsu), Italo Busi (Huawei)
 
-
 Notetaker: Lyndon
 
-Agenda Items: Validate TST new members and TAPI Project Leads; OIF Update; TAPI Planning; OIF MoU
+Agenda Items: Validate TST new members and TAPI Project Leads; OIF Update; TAPI Planning; OIF MoU; Panel session at Fyuz
 
 Meeting Notes:
 
@@ -24,7 +23,7 @@ Meeting Notes:
 - OIF MoU (Lyndon)
   - Lyndon to send out updated draft, adds Brian and Kishore as contacts for ONMI.  Jonathan to review and ask at OIF for their agreement.
 - Panel (Arturo) 
- - Arturo: had panel discussion at Fuzion with Telefonica, Ciena, Infinera and Fujitsu informing people about the role and importance of the TAPI work for optical transport, the need for collaboration and cooperation with involved SDOs.  Arturo can provide more detail at the TAPI session.
+ - Arturo: had panel discussion at Fyuz with Telefonica, Ciena, Infinera and Fujitsu informing people about the role and importance of the TAPI work for optical transport, the need for collaboration and cooperation with involved SDOs.  Arturo can provide more detail at the TAPI session.
 - next call - current schedule is 12/9 
  - Q on when we will discuss TAPI future roadmap - plan to discuss this on the next TAPI calls
  - Kam - regarding mailing lists - Lyndon to provide link to Kam for membership on IISOMI list, also follow up with Michelle on status of LF platform software - note domain name reservation that Jonathan made is yearly, will come up again in March 25, 2025 at about $20 per year
