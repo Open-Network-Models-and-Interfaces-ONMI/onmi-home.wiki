@@ -18,7 +18,6 @@ OIF (Jonathan)
 - any operator input on OIF survey?  Input would be welcome, contact Jonathan
 
 TAPI (Brian, Kishore)
--
 
 Other
 - February call conflicts with OIF meeting - we should plan to move a week earlier or later -
