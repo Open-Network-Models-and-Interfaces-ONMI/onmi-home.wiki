@@ -1,4 +1,4 @@
-2024‐12-09 TST Call Notes
+2025-01-13 TST Call Notes
 
 Attendees: Lyndon Ong (not affiliated), Jonathan Sadler (Infinera), Ramon, Juan Pablo, Kam, Stephen, Arturo, Italo, Kishore, Gabriele
 
