@@ -43,7 +43,7 @@ Meeting Notes:
 - Next call
 -- any conflicts with March 10 date?
 
-- Kam: Template for publication
+- Kam: Template for publications
 -- Bernd has created a template for future documents, we can check if there are any concerns with Linux Foundation
 -- should we still consider these TRs?  Who will manage the namespace?  Bernd has suggested "TLF/ONMI" to specify this is a Linux Foundation/ONMI specification
 -- would need to document how this works
