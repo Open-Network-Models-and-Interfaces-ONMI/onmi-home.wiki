@@ -1,6 +1,6 @@
 2025-02-03 TST Call Notes
 
-Attendees: Lyndon Ong (not affiliated), Ken Cinque (Lightriver), Jonathan (Infinera), Bernd, Kam, Italo, Brian, Arturo, Thorsten, Gabriele, Katharina Mohr, Ramon, Roshan, Stephen, Kishore
+Attendees: Lyndon Ong (not affiliated), Ken Cinque (Lightriver), Jonathan Sadler (Infinera), Bernd Zeuner, Kam Lam, Italo Busi (Huawei), Brian Johnson (Ciena), Arturo Mayoral (TIP), Thorsten Heinze (Telefonica Germany), Gabriele Galimberti (Infinera), Katharina Mohr, Ramon Casellas (CTTC), Roshan Joyce (Fujitsu), Stephen Shew (Infinera), Kishore Kumar (Nokia)
 
 Notetaker: Lyndon
 
