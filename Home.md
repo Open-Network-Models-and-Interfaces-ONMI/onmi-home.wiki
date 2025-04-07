@@ -17,7 +17,7 @@ The ONMI project currently includes 3 sub-projects:
     - Meetings: Tuesday 9:00 AM US Eastern (Daylight) Time. Duration two hours.
     - [Zoom]( https://zoom-lfx.platform.linuxfoundation.org/meetings/onmi-project)
     - Contacts: [Kishore Kumar](kishor.k_g@nokia.com), [Brian Johnson](bjohnson@ciena.com)
-  - **UPDATE **(April 7, 2025): TAPI 2.6.0 SDK is now **approved **
+### UPDATE (April 7, 2025): TAPI 2.6.0 SDK is now approved 
   
 ## xHaul (Wireless xHaul)
   - [xHaul home](https://github.com/Open-Network-Models-and-Interfaces-ONMI/xhaul-home)
