@@ -13,7 +13,8 @@ TAPI 2.6.0
 -- create announcement?  https://www.linuxfoundation.org/projects/standards
   -- look at previous ONF blog entries and compare with LF announcements (Lyndon and Brian possible follow up via email)
 -- where to publish the documents for download, also template (namespace, etc.)
-  -- Italo notes link for ISO pdf is not working (although ISO does have a Word template here https://www.iso.org/iso-templates.html) - note to LF about this
+  -- LF has previously pointed us to a page on templates: https://github.com/CommunitySpecification/Community_Specification/blob/main/7._CS_Template.md
+  -- Italo notes link for ISO guide is not working (although ISO does have a Word template here https://www.iso.org/iso-templates.html) - note to LF about this
   -- Kam notes Annex here is informative, while ITU-T Annex is normative but Appendix is informative - Brian notes that the sample shows both normative and informative annexes marked as such
   -- needs further discussion and review, esp. Foreword and what to insert there
   -- also ask Michelle to point to examples that we can follow (Lyndon can follow up)
