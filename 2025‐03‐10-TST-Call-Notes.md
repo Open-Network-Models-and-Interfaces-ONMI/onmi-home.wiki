@@ -1,5 +1,6 @@
 ONMI Steering Committee - 10.03.2025
 
+Note Taker: Arturo Mayoral
 
 
 Discussion topic: Adoption of Linux Foundation document templates
