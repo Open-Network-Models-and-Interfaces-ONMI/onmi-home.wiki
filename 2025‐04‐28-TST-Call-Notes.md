@@ -1,6 +1,6 @@
 2025-04-28 TST Call Notes
 
-Attendees: Lyndon Ong (not affiliated), 
+Attendees: Lyndon Ong (not affiliated), Stephen, Kam, Jonathan, Italo, Brian, Roshan, Kishore
 
 Notetaker: Lyndon
 
@@ -11,10 +11,20 @@ Meeting Notes:
 TAPI 2.6.0
 -- approved through Last Call
 -- create announcement?  https://www.linuxfoundation.org/projects/standards
--- other follow up
+  -- look at previous ONF blog entries and compare with LF announcements (Lyndon and Brian possible follow up via email)
+-- where to publish the documents for download, also template (namespace, etc.)
+  -- Italo notes link for ISO pdf is not working (although ISO does have a Word template) - note to LF about this
+  -- Kam notes Annex here is informative, while ITU-T Annex is normative but Appendix is informative - Brian notes that the sample shows both normative and informative annexes marked as such
+  -- needs further discussion and review, esp. Foreword and what to insert there
+  -- also ask Michelle to point to examples that we can follow (Lyndon can follow up)
+  -- Further discussion in both TAPI and IISOMI subgroups, report back at next TST call
+-- Brian notes TAPI had a discussion on streaming and where fixes would go, intention was to avoid creating too many branches and work with main branch
+  -- still looking at mechanisms for creating these
 
 Meeting Dates
--- Nigel interested in moving TST call due to conflict
--- Should we keep May call or cancel?
+-- Nigel interested in moving TST call due to conflict - move to one hour later?  OK for everyone on the call, reaffirm via emails (Lyndon)
+-- Should we keep May call or cancel?  Move to later in May - May 26th? reaffirm via emails (Lyndon)
+-- June 9th overlaps with ITU-T meeting - review on May 26th to see if we cancel or move this
 
+Note: need to add Arturo's notes from March call as a formal set of call notes in wiki
  
