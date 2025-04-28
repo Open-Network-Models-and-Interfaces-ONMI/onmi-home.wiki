@@ -10,7 +10,8 @@ Meeting Notes:
 
 TAPI 2.6.0
 -- approved through Last Call
--- follow up
+-- create announcement?  https://www.linuxfoundation.org/projects/standards
+-- other follow up
 
 Meeting Dates
 -- Nigel interested in moving TST call due to conflict
