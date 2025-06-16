@@ -18,4 +18,4 @@ Follow up on LF standards document template
 
 Summer TST schedule
 
--- July 14, Aug 11, Sep 15
+-- July 14, Aug 11, Sep 15 - impact of summer plans
