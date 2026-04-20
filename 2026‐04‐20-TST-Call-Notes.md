@@ -1,4 +1,4 @@
-Attendees: Jonathan, Brian, Lyndon, Italo, Kishore, Arturo, 
+Attendees: Jonathan, Brian, Lyndon, Italo, Kishore, Arturo, Nigel
 
 Note Taker: Lyndon
 
