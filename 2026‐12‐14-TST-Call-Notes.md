@@ -1,6 +1,6 @@
 Attendees:  Lyndon,
 
-Note Taker: Lyndon
+Notetaker: Lyndon
 
 Meeting Notes:
 
